@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\api_microservices_manager.props" />
+</Project>

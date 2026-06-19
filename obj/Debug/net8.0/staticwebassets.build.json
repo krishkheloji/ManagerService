@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "qEnQ8jKQGKp7krJ+WCtrRnSjLTUoVGyR1fdPAYXGxKw=",
+  "Source": "api_microservices_manager",
+  "BasePath": "_content/api_microservices_manager",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
